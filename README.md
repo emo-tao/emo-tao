@@ -1,14 +1,16 @@
 # 你好，我是 emo-tao 👋
 
-我把读工程论文、整理文献、准备答辩时反复用到的步骤做成了 **Codex Skills**。这里的项目都从一个具体问题出发，附有用法和适用条件。
+我把工程设计评审、论文阅读和答辩准备中经常用到的步骤做成了 **Codex Skills**。每个项目都附有示例和适用条件。
 
-## 最近在做 · [工科汇报助手 ysu-ppt](https://github.com/emo-tao/ysu-ppt)
+## 做工程汇报，选哪一款？
 
-改完最后一版 PPT，讲稿经常还停在上一版。我把每页要说的话写进 PowerPoint 原生备注，出处单独保留。调换页序后，直接从最终文件重新导出讲稿。
+| [engineering-ppt · 工程评审与技术汇报](https://github.com/emo-tao/engineering-ppt) | [ysu-ppt · 工科汇报助手](https://github.com/emo-tao/ysu-ppt) |
+| --- | --- |
+| [![工程评审版的封面、方案对比与偏差复核](https://raw.githubusercontent.com/emo-tao/engineering-ppt/main/examples/preview.png)](https://github.com/emo-tao/engineering-ppt) | [![工科汇报版的主图、方案对比与结构演进](https://raw.githubusercontent.com/emo-tao/ysu-ppt/main/examples/preview.png)](https://github.com/emo-tao/ysu-ppt) |
+| **方案评审、设计复核、试验汇报**。深青配橙色，无院校标识。用图表解释选型依据、装配偏差和验证计划。 | **课程设计、文献汇报、项目答辩**。蓝白配色，按章节串起问题、方案、计算和结论。 |
+| [下载 PowerPoint 空白模板](https://github.com/emo-tao/engineering-ppt/raw/refs/heads/main/assets/engineering.potx) · [设计复核示例](https://github.com/emo-tao/engineering-ppt/blob/main/examples/verification/outline.json) | [课程设计示例](https://github.com/emo-tao/ysu-ppt/blob/main/examples/course/outline.json) · [项目答辩示例](https://github.com/emo-tao/ysu-ppt/blob/main/examples/defense/outline.json) |
 
-[![同一个桌面分层架案例，从比较两种方案到检查装配偏差](https://raw.githubusercontent.com/emo-tao/ysu-ppt/main/examples/preview.png)](https://github.com/emo-tao/ysu-ppt)
-
-两套虚构案例用同一个桌面分层架演示 16 种版式。[课程设计](https://github.com/emo-tao/ysu-ppt/blob/main/examples/course/outline.json)讲清楚为什么选择这个方案，[项目答辩](https://github.com/emo-tao/ysu-ppt/blob/main/examples/defense/outline.json)继续追问，装配偏差会不会改变结论？
+两款都提供 16 种可编辑版式。每页讲稿和出处分开写入 PowerPoint 备注。调换页序后，直接从最终文稿导出逐页讲稿。
 
 ## 其他工具
 
