@@ -1,6 +1,18 @@
 # 你好，我是 emo-tao 👋
 
-我把机械设计评审、工程汇报和文献阅读中常用的步骤做成了 **Codex Skills**。下面的两个例子都能用 Python 标准库独立复算。
+我关注机械设计和工程研究，把读论文、写论文、画图、做设计评审和汇报时反复用到的步骤整理成 **Codex Skills**。
+
+## [工程论文写作与科研绘图](https://github.com/emo-tao/paper-and-figure-skills)
+
+**“方案 B 在所有载荷下的位移都更小。”能这样写进摘要吗？**
+
+| 示例数据 · 载荷与位移 | 结论能写到哪一步？ |
+| :---: | :--- |
+| [![载荷与位移示例，100 N 时两组数据的大小关系反转](https://raw.githubusercontent.com/emo-tao/paper-and-figure-skills/main/examples/demo-zh.png)](https://github.com/emo-tao/paper-and-figure-skills/tree/main/examples) | 25、50、75 N 时，B 的位移确实更小。到了 **100 N**，B 为 **0.48 mm**，比 A 大 **0.05 mm**。<br><br>我用这组示例数据演示怎样收窄结论、保留反例，并把图画到论文的实际栏宽。<br><br>[跟着案例走一遍](https://github.com/emo-tao/paper-and-figure-skills/tree/main/examples) · [下载数据](https://github.com/emo-tao/paper-and-figure-skills/blob/main/examples/load-displacement.csv) · [查看绘图脚本](https://github.com/emo-tao/paper-and-figure-skills/blob/main/skills/scientific-figure-making/scripts/paper_plot.py) |
+
+**5 个独立 Skill**　[论文构思](https://github.com/emo-tao/paper-and-figure-skills/tree/main/skills/tech-paper-template) · [起草与修改](https://github.com/emo-tao/paper-and-figure-skills/tree/main/skills/paper-writer) · [主图设计](https://github.com/emo-tao/paper-and-figure-skills/tree/main/skills/figure-designer) · [数据绘图](https://github.com/emo-tao/paper-and-figure-skills/tree/main/skills/scientific-figure-making) · [投稿前检查](https://github.com/emo-tao/paper-and-figure-skills/tree/main/skills/pre-submission-reviewer)
+
+另附 [ARS-Codex 3.24.2 稿件检查补丁](https://github.com/emo-tao/paper-and-figure-skills/tree/main/integrations/academic-research-suite)。以上为第三方项目的非商业改编与适配，[原作者、两份参考指南及分项许可](https://github.com/emo-tao/paper-and-figure-skills/blob/main/NOTICE.md)均已列出。
 
 ## 设计评审时，哪些问题容易漏掉？
 
@@ -10,7 +22,7 @@
 | **抽屉两端都放得下，为什么推到一半会卡住？** 沿路径找出干涉区间，调整装配顺序，再检查批头能否退出。 | **槽宽处处为正，型芯就能退出吗？** 比较名义尺寸和公差极限下的投影净距，找出要复核的侧壁。 |
 | [抽屉装配示例](https://github.com/emo-tao/dfm-assembly/blob/main/examples/drawer.json) · [路径计算脚本](https://github.com/emo-tao/dfm-assembly/blob/main/scripts/check_path.py) | [导向槽示例](https://github.com/emo-tao/dfm-injection-molding/blob/main/examples/guide-slot.json) · [截面计算脚本](https://github.com/emo-tao/dfm-injection-molding/blob/main/scripts/check_draft.py) |
 
-示例采用假设尺寸，分别用长方体直线平移和二维直壁截面筛查风险。实际零件还需要结合三维模型和试装或试模结果判断。
+这两个示例都能用 Python 标准库独立复算。示例采用假设尺寸，分别用长方体直线平移和二维直壁截面筛查风险。实际零件还需要结合三维模型和试装或试模结果判断。
 
 ## 做工程汇报，选哪一款？
 
@@ -32,9 +44,9 @@
 
 各仓库的 README 包含安装方式与示例。欢迎在对应项目的 Issues 里分享可复现的问题，附上脱敏后的输入和预期结果。
 
-## 我在用的第三方 Skills
+## 上游项目与其他常用工具
 
-下面 10 个工具来自 6 个项目。链接指向原作者仓库，安装方式和使用许可见各项目说明。
+下表保留 10 个 Skill 的原项目入口。论文写作和绘图的改动见上方合集，原版安装说明和许可见各自仓库。
 
 | 用途 | 原项目 | Skill |
 | --- | --- | --- |
